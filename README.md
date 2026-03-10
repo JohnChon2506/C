@@ -1,2 +1,2 @@
-# C - NOHU169
-Phần mềm hỗ trợ vận hành NOHU169
+# C 
+Phần mềm hỗ trợ vận hành 
